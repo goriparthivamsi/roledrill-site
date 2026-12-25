@@ -21,21 +21,23 @@
     <div class="card">
       <p><a href="index.html">← RoleDrill Home</a></p>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective Date: December 15, 2026</p>
+      <p class="updated">Effective Date: December 24, 2026</p>
 
       <p>RoleDrill is designed to keep your interview preparation 100% private. We do not require an account, run a backend server, display ads, or include any third-party analytics or tracking SDKs.</p>
 
       <h2>1. Data Stored on Your Device</h2>
-      <p>Job descriptions you paste, import, or scan, along with your audio recordings, transcripts, and practice scores, are stored locally on your device. Audio files are excluded from external backups and never leave your device.</p>
+      <p>Job descriptions you paste, share, import, or scan, along with your audio recordings, transcripts, and practice scores, are stored locally on your device. On Android, data is stored in a local Room database with cloud backup disabled (<code>android:allowBackup="false"</code>) and data extraction rules excluding the database, audio, and exported reports. On both platforms, audio files are excluded from external backups and never leave your device.</p>
 
-      <h2>2. On-Device Speech Recognition &amp; AI</h2>
-      <p>Spoken answers are transcribed strictly on your device using Apple's SpeechAnalyzer framework. Job parsing, question generation, and rubric scoring run strictly on your device using Apple Foundation Models.</p>
+      <h2>2. On-Device Speech Recognition, OCR &amp; AI</h2>
+      <p><strong>iOS:</strong> Spoken answers are transcribed strictly on your device using Apple's SpeechAnalyzer framework. Job parsing, question generation, and rubric scoring run strictly on your device using Apple Foundation Models.</p>
+      <p><strong>Android:</strong> RoleDrill v1.0 requests <strong>no <code>INTERNET</code> permission</strong>. Spoken answers are transcribed on-device using Android's offline speech recognition service. Camera and PDF scans use bundled on-device ML Kit text recognition. Job parsing, question generation, and rubric scoring run locally via Gemini Nano (Android AICore on supported devices) or our built-in deep local NLP engine.</p>
 
-      <h2>3. Purchases &amp; Keychain Storage</h2>
-      <p>Subscriptions are processed directly by Apple via StoreKit 2. We never receive your payment details. A numeric counter tracking lifetime free job description usage is stored locally in your device Keychain.</p>
+      <h2>3. Purchases &amp; Local Storage</h2>
+      <p><strong>iOS:</strong> Subscriptions are processed directly by Apple via StoreKit 2. We never receive your payment details. A numeric counter tracking lifetime free job description usage is stored locally in your device Keychain.</p>
+      <p><strong>Android:</strong> RoleDrill for Android v1.0 is completely free with no in-app purchases and zero network permissions. If optional RoleDrill Pro subscriptions are introduced in a future update, payments will be processed directly by Google Play Billing and this policy (along with Play Console Data Safety) will be updated accordingly.</p>
 
       <h2>4. Deleting Your Data</h2>
-      <p>You can delete individual sessions in History or wipe all locally stored job descriptions, transcripts, scores, and audio recordings at any time via Settings → Delete All Data.</p>
+      <p>You can delete individual sessions in History or wipe all locally stored job descriptions, transcripts, scores, and audio recordings at any time via Settings → Delete All Data (or Settings → Erase All Data on Android).</p>
 
       <h2>5. AI Feedback Disclaimer</h2>
       <p>Scores and coaching suggestions are AI-generated practice feedback only and do not represent a hiring prediction, HR assessment, or employment decision.</p>
