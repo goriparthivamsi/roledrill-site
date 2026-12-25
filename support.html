@@ -1,44 +1,144 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="cobalt">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support — RoleDrill</title>
-  <style>
-    :root { color-scheme: light dark; --accent: #3B58C9; --bg: #f6f7fb; --card: #ffffff; --text: #111827; --muted: #4b5563; }
-    @media (prefers-color-scheme: dark) { :root { --accent: #6386F4; --bg: #0c1020; --card: #151b30; --text: #f3f4f6; --muted: #9ca3af; } }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
-    .card { background: var(--card); border-radius: 20px; padding: 28px; box-shadow: 0 8px 30px rgba(0,0,0,0.06); margin-bottom: 20px; }
-    h1 { margin-top: 0; }
-    h2 { margin-top: 24px; font-size: 1.2rem; }
-    a { color: var(--accent); }
-  </style>
+  <title>Support &amp; FAQ — RoleDrill</title>
+  <meta name="description" content="RoleDrill Support & FAQ for iOS and Android: supported devices, Gemini Nano & Apple Intelligence, subscriptions, microphone access, PDF export, and data deletion.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
 </head>
 <body>
-  <main>
-    <div class="card">
-      <p><a href="index.html">← RoleDrill Home</a></p>
-      <h1>Support &amp; FAQ</h1>
-      <p>Need help? Email us anytime at <a href="mailto:gvkvy8620@gmail.com">gvkvy8620@gmail.com</a>.</p>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html" aria-label="RoleDrill Home">
+        <svg class="brand-mark" width="26" height="26" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="2" y="10" width="3.2" height="8" rx="1.6" fill="currentColor" />
+          <rect x="7.2" y="6" width="3.2" height="16" rx="1.6" fill="currentColor" />
+          <rect class="bar-center" x="12.4" y="2" width="3.2" height="24" rx="1.6" />
+          <rect x="17.6" y="7.5" width="3.2" height="13" rx="1.6" fill="currentColor" />
+          <rect x="22.8" y="10.5" width="3.2" height="7" rx="1.6" fill="currentColor" />
+        </svg>
+        <span>RoleDrill</span>
+      </a>
 
-      <h2>What devices are supported?</h2>
-      <p><strong>iOS:</strong> RoleDrill requires iOS 27 or iPadOS 27 on a device that supports Apple Intelligence (including iPhone, iPhone Duo, and iPad). If Apple Intelligence is turned off or still downloading, the app explains how to enable it before offering any subscription.</p>
-      <p><strong>Android:</strong> RoleDrill supports Android 9 (API 28) and later. Devices with Android AICore run Gemini Nano on-device; all other Android 9+ devices use RoleDrill's built-in deep local NLP engine with zero cloud calls.</p>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="terms.html">Terms</a>
+      </nav>
 
-      <h2>How do I manage or cancel my Pro subscription?</h2>
-      <p><strong>iOS:</strong> Open RoleDrill → Settings → Manage Subscription, or go to iOS Settings → your Apple Account → Subscriptions. You can also restore an existing subscription anytime using Restore Purchases.</p>
-      <p><strong>Android:</strong> RoleDrill for Android v1.0 is completely free. When optional Pro subscriptions are enabled via Google Play in a future release, you can manage or cancel them anytime in Google Play → Payments &amp; Subscriptions → Subscriptions.</p>
-
-      <h2>What happens if I deny Microphone access?</h2>
-      <p>You can still practice using Type Answer mode, or re-enable microphone access in <strong>iOS Settings → RoleDrill → Microphone</strong> or <strong>Android Settings → Apps → RoleDrill → Permissions → Microphone</strong>.</p>
-
-      <h2>How do I export a PDF report?</h2>
-      <p>Open any completed interview in Practice or History and tap Save PDF or Share. On iOS it saves to Downloads, iCloud Drive, or anywhere in Files. On Android it exports to <code>Downloads/RoleDrill/RoleDrill.pdf</code>.</p>
-
-      <h2>How do I delete all my data?</h2>
-      <p>Open Settings → Delete All Data / Erase All Data (or the trash icon in History). All job descriptions, transcripts, scores, and recordings stored on your device are permanently removed.</p>
+      <div class="theme-switcher" role="group" aria-label="Studio theme color">
+        <button class="swatch-btn swatch-cobalt" data-theme="cobalt" title="Cobalt" aria-label="Cobalt theme" aria-pressed="true"></button>
+        <button class="swatch-btn swatch-emerald" data-theme="emerald" title="Emerald" aria-label="Emerald theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-ember" data-theme="ember" title="Ember" aria-label="Ember theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-amethyst" data-theme="amethyst" title="Amethyst" aria-label="Amethyst theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-crimson" data-theme="crimson" title="Crimson" aria-label="Crimson theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-graphite" data-theme="graphite" title="Graphite" aria-label="Graphite theme" aria-pressed="false"></button>
+      </div>
     </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="obsidian-hero compact">
+      <svg class="hero-wave-bg" viewBox="0 0 1000 340" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 150 C 280 70, 580 230, 1000 130" fill="none" stroke="var(--accent-luminous)" stroke-width="1.8" />
+        <path d="M0 230 C 320 150, 620 290, 1000 205" fill="none" stroke="var(--accent-luminous)" stroke-width="1.2" />
+      </svg>
+
+      <div class="obsidian-hero-grid">
+        <div>
+          <span class="mono-label hero-eyebrow">HELP CENTER · IOS &amp; ANDROID</span>
+          <h1>Support &amp; FAQ</h1>
+          <p class="hero-lead">Quick answers on supported devices, offline speech, PDF dossier exports, subscriptions, and local data erasure. Still stuck? Reach out directly.</p>
+          <div class="hero-actions">
+            <a class="btn-primary-light" href="mailto:gvkvy8620@gmail.com">Email Support →</a>
+            <a class="btn-ghost-dark" href="privacy.html">Read Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-stack" aria-label="Frequently Asked Questions">
+      <details class="faq-item" open>
+        <summary>What devices are supported?</summary>
+        <div class="faq-body">
+          <div class="split-notes">
+            <div class="split-note">
+              <span class="mono-label">IOS &amp; IPADOS</span>
+              <p>Requires iOS 27 or iPadOS 27 on a device that supports Apple Intelligence (including iPhone, iPhone Duo, and iPad). If Apple Intelligence is turned off or still downloading, RoleDrill explains how to enable it before offering any subscription.</p>
+            </div>
+            <div class="split-note">
+              <span class="mono-label">ANDROID</span>
+              <p>Supports Android 9 (API 28) and later across phones, foldables, and tablets. Devices with Android AICore run Gemini Nano on-device; all other Android 9+ devices use RoleDrill's built-in deep local NLP engine with zero cloud calls.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="faq-item" open>
+        <summary>How do I manage or cancel my Pro subscription?</summary>
+        <div class="faq-body">
+          <div class="split-notes">
+            <div class="split-note">
+              <span class="mono-label">IOS</span>
+              <p>Open <strong>RoleDrill → Settings → Manage Subscription</strong>, or go to <strong>iOS Settings → your Apple Account → Subscriptions</strong>. You can restore an existing subscription anytime via <strong>Restore Purchases</strong>.</p>
+            </div>
+            <div class="split-note">
+              <span class="mono-label">ANDROID</span>
+              <p>RoleDrill for Android v1.0 is completely free. When optional Pro subscriptions are enabled via Google Play in a future release, you can manage or cancel anytime in <strong>Google Play → Payments &amp; Subscriptions → Subscriptions</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What happens if I deny Microphone access?</summary>
+        <div class="faq-body">
+          <p>You can still rehearse seamlessly using <strong>Type Answer</strong> mode on any question, or re-enable microphone access anytime:</p>
+          <ul class="clean-list">
+            <li><strong>iOS:</strong> Settings → RoleDrill → Microphone</li>
+            <li><strong>Android:</strong> Settings → Apps → RoleDrill → Permissions → Microphone</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do I export a PDF report?</summary>
+        <div class="faq-body">
+          <p>Open any completed interview dossier in <strong>Practice</strong> or <strong>History</strong> and tap <strong>Save PDF</strong> or <strong>Share</strong>. Every report includes your rubric scores, full recorded answers, diagnosis, STAR reconstruction plan, and stronger model answers.</p>
+          <ul class="clean-list">
+            <li><strong>iOS:</strong> Saves to Downloads, iCloud Drive, or anywhere in Files.</li>
+            <li><strong>Android:</strong> Saves a selectable multi-page PDF to <code>Downloads/RoleDrill/RoleDrill.pdf</code>.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do I delete all my data?</summary>
+        <div class="faq-body">
+          <p>Open <strong>Settings → Delete All Data</strong> (iOS) or <strong>Settings → Erase All Local Data</strong> (Android), or tap the trash icon in <strong>History</strong>. All job descriptions, transcripts, rubric scores, PDF reports, and recordings stored on your device are permanently removed.</p>
+        </div>
+      </details>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div><strong>RoleDrill</strong> · Direct Support: <a href="mailto:gvkvy8620@gmail.com">gvkvy8620@gmail.com</a></div>
+    <div class="footer-links">
+      <a href="index.html">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </div>
+    <p class="disclaimer-note">Scores and feedback are AI-generated for interview practice only and are not a hiring prediction or employment evaluation.</p>
+  </footer>
+
+  <nav class="mobile-pill-dock" aria-label="Mobile Navigation">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="terms.html">Terms</a>
+  </nav>
 </body>
 </html>

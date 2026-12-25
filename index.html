@@ -1,40 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="cobalt">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RoleDrill — Private Spoken Interview Practice</title>
-  <style>
-    :root { color-scheme: light dark; --accent: #3B58C9; --bg: #f6f7fb; --card: #ffffff; --text: #111827; --muted: #4b5563; }
-    @media (prefers-color-scheme: dark) { :root { --accent: #6386F4; --bg: #0c1020; --card: #151b30; --text: #f3f4f6; --muted: #9ca3af; } }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
-    .card { background: var(--card); border-radius: 20px; padding: 28px; box-shadow: 0 8px 30px rgba(0,0,0,0.06); margin-bottom: 20px; }
-    h1 { font-size: 2.2rem; margin: 0 0 12px; }
-    a { color: var(--accent); text-decoration: none; font-weight: 600; }
-    nav { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 24px; }
-    footer { margin-top: 40px; font-size: 0.9rem; color: var(--muted); }
-  </style>
+  <title>RoleDrill — 100% On-Device Spoken Interview Practice</title>
+  <meta name="description" content="Turn any job description into a private spoken practice interview powered 100% on-device by Apple Intelligence on iOS and Gemini Nano on Android.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
 </head>
 <body>
-  <main>
-    <div class="card">
-      <h1>RoleDrill</h1>
-      <p>Turn any job description into a realistic spoken practice interview—powered 100% on-device by Apple Intelligence &amp; SpeechAnalyzer on iOS and Gemini Nano (via AICore) &amp; Offline Speech on Android. No login, no ads, and no third-party tracking.</p>
-      <ul>
-        <li>Paste text, share from job boards, import PDF/DOCX/TXT, or scan job postings with your camera.</li>
-        <li>Rehearse aloud with live on-device transcription, or type answers anytime.</li>
-        <li>Review fixed-rubric 0–100 scores, strengths, gaps, stronger sample answers, and selectable PDF reports.</li>
-      </ul>
-      <nav>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html" aria-label="RoleDrill Home">
+        <svg class="brand-mark" width="26" height="26" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="2" y="10" width="3.2" height="8" rx="1.6" fill="currentColor" />
+          <rect x="7.2" y="6" width="3.2" height="16" rx="1.6" fill="currentColor" />
+          <rect class="bar-center" x="12.4" y="2" width="3.2" height="24" rx="1.6" />
+          <rect x="17.6" y="7.5" width="3.2" height="13" rx="1.6" fill="currentColor" />
+          <rect x="22.8" y="10.5" width="3.2" height="7" rx="1.6" fill="currentColor" />
+        </svg>
+        <span>RoleDrill</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms</a>
       </nav>
+
+      <div class="theme-switcher" role="group" aria-label="Studio theme color">
+        <button class="swatch-btn swatch-cobalt" data-theme="cobalt" title="Cobalt" aria-label="Cobalt theme" aria-pressed="true"></button>
+        <button class="swatch-btn swatch-emerald" data-theme="emerald" title="Emerald" aria-label="Emerald theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-ember" data-theme="ember" title="Ember" aria-label="Ember theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-amethyst" data-theme="amethyst" title="Amethyst" aria-label="Amethyst theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-crimson" data-theme="crimson" title="Crimson" aria-label="Crimson theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-graphite" data-theme="graphite" title="Graphite" aria-label="Graphite theme" aria-pressed="false"></button>
+      </div>
     </div>
-    <footer>
-      Scores and feedback are AI-generated for interview practice only and are not a hiring prediction or employment evaluation.
-    </footer>
+  </header>
+
+  <main class="page-shell">
+    <section class="obsidian-hero">
+      <svg class="hero-wave-bg" viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 160 C 260 70, 560 250, 1000 130" fill="none" stroke="var(--accent-luminous)" stroke-width="2" />
+        <path d="M0 210 C 310 120, 620 290, 1000 185" fill="none" stroke="var(--accent-luminous)" stroke-width="1.6" />
+        <path d="M0 260 C 280 185, 650 325, 1000 240" fill="none" stroke="var(--accent-luminous)" stroke-width="1.2" />
+      </svg>
+
+      <div class="obsidian-hero-grid">
+        <div>
+          <span class="mono-label hero-eyebrow">ZERO-CLOUD INTERVIEW STUDIO</span>
+          <h1>Rehearse any job description. 100% on-device.</h1>
+          <p class="hero-lead">Turn any posting into a tailored spoken drill—powered locally by Apple Intelligence &amp; SpeechAnalyzer on iOS and Gemini Nano (via AICore) &amp; Offline Speech on Android. No login, no ads, and zero cloud tracking.</p>
+
+          <div class="hero-meta-row">
+            <span class="telemetry-chip"><span class="telemetry-dot"></span>0 KB Sent to Cloud</span>
+            <span class="telemetry-chip"><span class="telemetry-dot accent"></span>5 · 10 · 15 Tailored Questions</span>
+            <span class="telemetry-chip"><span class="telemetry-dot"></span>No Account Required</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn-primary-light" href="privacy.html">Inspect Privacy Vault →</a>
+            <a class="btn-ghost-dark" href="support.html">Support &amp; FAQ</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="enclave-svg" viewBox="0 0 220 220">
+            <defs>
+              <radialGradient id="enclaveGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="var(--accent-luminous)" stop-opacity="0.34" />
+                <stop offset="100%" stop-color="var(--accent-luminous)" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <circle cx="110" cy="110" r="96" fill="url(#enclaveGlow)" />
+            <!-- Silicon traces -->
+            <g stroke="var(--accent-luminous)" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round">
+              <line x1="62" y1="80" x2="30" y2="80" /><line x1="62" y1="100" x2="30" y2="100" /><line x1="62" y1="120" x2="30" y2="120" /><line x1="62" y1="140" x2="30" y2="140" />
+              <line x1="158" y1="80" x2="190" y2="80" /><line x1="158" y1="100" x2="190" y2="100" /><line x1="158" y1="120" x2="190" y2="120" /><line x1="158" y1="140" x2="190" y2="140" />
+              <line x1="80" y1="62" x2="80" y2="30" /><line x1="100" y1="62" x2="100" y2="30" /><line x1="120" y1="62" x2="120" y2="30" /><line x1="140" y1="62" x2="140" y2="30" />
+              <line x1="80" y1="158" x2="80" y2="190" /><line x1="100" y1="158" x2="100" y2="190" /><line x1="120" y1="158" x2="120" y2="190" /><line x1="140" y1="158" x2="140" y2="190" />
+            </g>
+            <rect x="62" y="62" width="96" height="96" rx="20" fill="rgba(13,19,38,0.85)" stroke="var(--accent-luminous)" stroke-opacity="0.5" stroke-width="2" />
+            <rect x="74" y="74" width="72" height="72" rx="14" fill="none" stroke="var(--accent-luminous)" stroke-opacity="0.22" stroke-width="1.5" />
+            <path d="M110 85 L129 94 L126 113 C124 124 117 131 110 135 C103 131 96 124 94 113 L91 94 Z" fill="var(--accent-luminous)" fill-opacity="0.2" stroke="var(--accent-luminous)" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M102 110 L108 116 L119 104" fill="none" stroke="#34D399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <div>
+        <span class="mono-label" style="color: var(--accent);">APP ARCHITECTURE</span>
+        <h2>Built like a studio instrument</h2>
+      </div>
+    </div>
+
+    <section class="stage-grid" aria-label="Core Workflow">
+      <article class="porcelain-card">
+        <div class="stage-step">01</div>
+        <h3>Drop Any Job Description</h3>
+        <p>Paste text, share straight from LinkedIn or Chrome, import PDF/DOCX/TXT files, or scan postings with your camera. Choose 5, 10, or 15 tailored questions and preview the parsed role brief before starting.</p>
+      </article>
+
+      <article class="porcelain-card">
+        <div class="stage-step">02</div>
+        <h3>Rehearse Aloud or Typed</h3>
+        <p>Speak naturally in a distraction-free dark studio with continuous offline transcription, live STAR beat tracking (Situation, Task, Action, Result), and one-tap Type Answer fallback anywhere.</p>
+      </article>
+
+      <article class="porcelain-card">
+        <div class="stage-step">03</div>
+        <h3>Honest Rubric &amp; PDF Dossier</h3>
+        <p>Review zero-inflation 0–100 scores across Relevance, Structure, Metrics, and Clarity—complete with diagnosis, a 4-step STAR reconstruction plan, upgraded phrasing diffs, and selectable PDF export.</p>
+      </article>
+    </section>
+
+    <div class="section-head">
+      <div>
+        <span class="mono-label" style="color: var(--accent);">PLATFORM NATIVE</span>
+        <h2>Designed natively for iOS &amp; Android</h2>
+      </div>
+    </div>
+
+    <section class="platform-grid" aria-label="Platform Details">
+      <article class="platform-card">
+        <span class="mono-label">IOS &amp; IPADOS 27</span>
+        <h3>Apple Intelligence &amp; SpeechAnalyzer</h3>
+        <ul class="clean-list">
+          <li>On-device job parsing, question generation, and rubric scoring via Apple Foundation Models.</li>
+          <li>Live local transcription with Apple SpeechAnalyzer and iPhone Duo / iPad layouts.</li>
+          <li>StoreKit 2 subscriptions with 2 free lifetime job descriptions and full PDF export.</li>
+        </ul>
+      </article>
+
+      <article class="platform-card">
+        <span class="mono-label">ANDROID 9+ · MATERIAL 3 EXPRESSIVE</span>
+        <h3>Gemini Nano (AICore) &amp; Deep Local NLP</h3>
+        <ul class="clean-list">
+          <li>On-device Gemini Nano inference on AICore devices with built-in deep local NLP fallback on all Android 9+ devices.</li>
+          <li>Zero <code>INTERNET</code> permission in v1.0, local Room vault, and 6 user-selectable Studio Theme Colors + Material You.</li>
+          <li>Adaptive foldable/tablet split studio, ML Kit offline OCR, and multi-page <code>RoleDrill.pdf</code> export.</li>
+        </ul>
+      </article>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div><strong>RoleDrill</strong> · Private Spoken Interview Practice</div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support &amp; FAQ</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="mailto:gvkvy8620@gmail.com">Contact</a>
+    </div>
+    <p class="disclaimer-note">Scores and feedback are AI-generated for interview practice only and are not a hiring prediction or employment evaluation.</p>
+  </footer>
+
+  <nav class="mobile-pill-dock" aria-label="Mobile Navigation">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+    <a href="terms.html">Terms</a>
+  </nav>
 </body>
 </html>

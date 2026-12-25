@@ -1,50 +1,201 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="cobalt">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — RoleDrill</title>
-  <style>
-    :root { color-scheme: light dark; --accent: #3B58C9; --bg: #f6f7fb; --card: #ffffff; --text: #111827; --muted: #4b5563; }
-    @media (prefers-color-scheme: dark) { :root { --accent: #6386F4; --bg: #0c1020; --card: #151b30; --text: #f3f4f6; --muted: #9ca3af; } }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-    main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
-    .card { background: var(--card); border-radius: 20px; padding: 28px; box-shadow: 0 8px 30px rgba(0,0,0,0.06); }
-    h1 { margin-top: 0; }
-    h2 { margin-top: 24px; font-size: 1.2rem; }
-    a { color: var(--accent); }
-    .updated { color: var(--muted); font-size: 0.9rem; }
-  </style>
+  <meta name="description" content="RoleDrill Zero-Cloud Privacy Policy: 100% on-device interview preparation on iOS and Android with no accounts, no backend servers, and no tracking.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
 </head>
 <body>
-  <main>
-    <div class="card">
-      <p><a href="index.html">← RoleDrill Home</a></p>
-      <h1>Privacy Policy</h1>
-      <p class="updated">Effective Date: December 24, 2026</p>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html" aria-label="RoleDrill Home">
+        <svg class="brand-mark" width="26" height="26" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="2" y="10" width="3.2" height="8" rx="1.6" fill="currentColor" />
+          <rect x="7.2" y="6" width="3.2" height="16" rx="1.6" fill="currentColor" />
+          <rect class="bar-center" x="12.4" y="2" width="3.2" height="24" rx="1.6" />
+          <rect x="17.6" y="7.5" width="3.2" height="13" rx="1.6" fill="currentColor" />
+          <rect x="22.8" y="10.5" width="3.2" height="7" rx="1.6" fill="currentColor" />
+        </svg>
+        <span>RoleDrill</span>
+      </a>
 
-      <p>RoleDrill is designed to keep your interview preparation 100% private. We do not require an account, run a backend server, display ads, or include any third-party analytics or tracking SDKs.</p>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms</a>
+      </nav>
 
-      <h2>1. Data Stored on Your Device</h2>
-      <p>Job descriptions you paste, share, import, or scan, along with your audio recordings, transcripts, and practice scores, are stored locally on your device. On Android, data is stored in a local Room database with cloud backup disabled (<code>android:allowBackup="false"</code>) and data extraction rules excluding the database, audio, and exported reports. On both platforms, audio files are excluded from external backups and never leave your device.</p>
+      <div class="theme-switcher" role="group" aria-label="Studio theme color">
+        <button class="swatch-btn swatch-cobalt" data-theme="cobalt" title="Cobalt" aria-label="Cobalt theme" aria-pressed="true"></button>
+        <button class="swatch-btn swatch-emerald" data-theme="emerald" title="Emerald" aria-label="Emerald theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-ember" data-theme="ember" title="Ember" aria-label="Ember theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-amethyst" data-theme="amethyst" title="Amethyst" aria-label="Amethyst theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-crimson" data-theme="crimson" title="Crimson" aria-label="Crimson theme" aria-pressed="false"></button>
+        <button class="swatch-btn swatch-graphite" data-theme="graphite" title="Graphite" aria-label="Graphite theme" aria-pressed="false"></button>
+      </div>
+    </div>
+  </header>
 
-      <h2>2. On-Device Speech Recognition, OCR &amp; AI</h2>
-      <p><strong>iOS:</strong> Spoken answers are transcribed strictly on your device using Apple's SpeechAnalyzer framework. Job parsing, question generation, and rubric scoring run strictly on your device using Apple Foundation Models.</p>
-      <p><strong>Android:</strong> RoleDrill v1.0 requests <strong>no <code>INTERNET</code> permission</strong>. Spoken answers are transcribed on-device using Android's offline speech recognition service. Camera and PDF scans use bundled on-device ML Kit text recognition. Job parsing, question generation, and rubric scoring run locally via Gemini Nano (Android AICore on supported devices) or our built-in deep local NLP engine.</p>
+  <main class="page-shell">
+    <section class="obsidian-hero compact">
+      <svg class="hero-wave-bg" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 140 C 300 60, 600 220, 1000 120" fill="none" stroke="var(--accent-luminous)" stroke-width="1.8" />
+        <path d="M0 220 C 340 140, 640 280, 1000 190" fill="none" stroke="var(--accent-luminous)" stroke-width="1.2" />
+      </svg>
 
-      <h2>3. Purchases &amp; Local Storage</h2>
-      <p><strong>iOS:</strong> Subscriptions are processed directly by Apple via StoreKit 2. We never receive your payment details. A numeric counter tracking lifetime free job description usage is stored locally in your device Keychain.</p>
-      <p><strong>Android:</strong> RoleDrill for Android v1.0 is completely free with no in-app purchases and zero network permissions. If optional RoleDrill Pro subscriptions are introduced in a future update, payments will be processed directly by Google Play Billing and this policy (along with Play Console Data Safety) will be updated accordingly.</p>
+      <div class="obsidian-hero-grid">
+        <div>
+          <span class="mono-label hero-eyebrow">ZERO-CLOUD ENCLAVE · EFFECTIVE DECEMBER 24, 2026</span>
+          <h1>Privacy Policy</h1>
+          <p class="hero-lead">RoleDrill is built to keep your interview preparation 100% private. We do not require an account, run a backend server, display ads, or include any third-party analytics or tracking SDKs.</p>
+          <div class="hero-meta-row">
+            <span class="telemetry-chip"><span class="telemetry-dot"></span>0 KB Sent to Cloud</span>
+            <span class="telemetry-chip"><span class="telemetry-dot"></span>No Backend Servers</span>
+            <span class="telemetry-chip"><span class="telemetry-dot accent"></span>Android v1.0: Zero INTERNET Permission</span>
+          </div>
+        </div>
 
-      <h2>4. Deleting Your Data</h2>
-      <p>You can delete individual sessions in History or wipe all locally stored job descriptions, transcripts, scores, and audio recordings at any time via Settings → Delete All Data (or Settings → Erase All Data on Android).</p>
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="enclave-svg" viewBox="0 0 220 220">
+            <g stroke="var(--accent-luminous)" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round">
+              <line x1="62" y1="84" x2="32" y2="84" /><line x1="62" y1="110" x2="32" y2="110" /><line x1="62" y1="136" x2="32" y2="136" />
+              <line x1="158" y1="84" x2="188" y2="84" /><line x1="158" y1="110" x2="188" y2="110" /><line x1="158" y1="136" x2="188" y2="136" />
+              <line x1="84" y1="62" x2="84" y2="32" /><line x1="110" y1="62" x2="110" y2="32" /><line x1="136" y1="62" x2="136" y2="32" />
+              <line x1="84" y1="158" x2="84" y2="188" /><line x1="110" y1="158" x2="110" y2="188" /><line x1="136" y1="158" x2="136" y2="188" />
+            </g>
+            <rect x="62" y="62" width="96" height="96" rx="22" fill="rgba(13,19,38,0.9)" stroke="var(--accent-luminous)" stroke-opacity="0.52" stroke-width="2" />
+            <path d="M110 84 L130 93 L127 113 C125 124 118 132 110 136 C102 132 95 124 93 113 L90 93 Z" fill="var(--accent-luminous)" fill-opacity="0.2" stroke="var(--accent-luminous)" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M102 110 L108 116 L119 104" fill="none" stroke="#34D399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </section>
 
-      <h2>5. AI Feedback Disclaimer</h2>
-      <p>Scores and coaching suggestions are AI-generated practice feedback only and do not represent a hiring prediction, HR assessment, or employment decision.</p>
+    <div class="doc-layout">
+      <aside class="doc-toc" aria-label="Privacy sections">
+        <span class="mono-label">ON THIS PAGE</span>
+        <ol>
+          <li><a href="#summary">At a Glance</a></li>
+          <li><a href="#local-storage">1. Data Stored on Your Device</a></li>
+          <li><a href="#on-device-ai">2. On-Device Speech, OCR &amp; AI</a></li>
+          <li><a href="#purchases">3. Purchases &amp; Local Storage</a></li>
+          <li><a href="#deletion">4. Deleting Your Data</a></li>
+          <li><a href="#disclaimer">5. AI Feedback Disclaimer</a></li>
+          <li><a href="#contact">6. Contact</a></li>
+        </ol>
+      </aside>
 
-      <h2>6. Contact</h2>
-      <p>Questions about privacy? Email <a href="mailto:gvkvy8620@gmail.com">gvkvy8620@gmail.com</a>.</p>
+      <article class="doc-article">
+        <section class="doc-section" id="summary">
+          <h2><span class="sec-num">00</span> Privacy At a Glance</h2>
+          <p>Every job description, recording, transcript, rubric score, and PDF report stays strictly inside your device's local sandbox.</p>
+          <div class="matrix-wrap">
+            <table class="privacy-table">
+              <thead>
+                <tr>
+                  <th>Practice</th>
+                  <th>iOS</th>
+                  <th>Android</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Account / Login Required</td>
+                  <td class="status-yes">No</td>
+                  <td class="status-yes">No</td>
+                </tr>
+                <tr>
+                  <td>Cloud Backend or Analytics SDKs</td>
+                  <td class="status-yes">None (0 KB sent)</td>
+                  <td class="status-yes">None (no INTERNET permission in v1.0)</td>
+                </tr>
+                <tr>
+                  <td>AI &amp; Speech Processing</td>
+                  <td>Apple Foundation Models + SpeechAnalyzer</td>
+                  <td>Gemini Nano (AICore) / Local NLP + Offline Speech</td>
+                </tr>
+                <tr>
+                  <td>Cloud Audio Backup</td>
+                  <td>Excluded from external backups</td>
+                  <td>Disabled (<code>allowBackup="false"</code> + extraction rules)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="doc-section" id="local-storage">
+          <h2><span class="sec-num">01</span> Data Stored on Your Device</h2>
+          <p>Job descriptions you paste, share, import, or scan—along with your audio recordings, transcripts, and practice scores—are stored strictly locally on your device.</p>
+          <p>On Android, data is stored in a local Room SQLite database with cloud backup disabled (<code>android:allowBackup="false"</code>) and data extraction rules excluding the database, audio, and exported reports. On both iOS and Android, audio files are excluded from external backups and never leave your device.</p>
+        </section>
+
+        <section class="doc-section" id="on-device-ai">
+          <h2><span class="sec-num">02</span> On-Device Speech Recognition, OCR &amp; AI</h2>
+          <div class="split-notes">
+            <div class="split-note">
+              <span class="mono-label">IOS &amp; IPADOS</span>
+              <p>Spoken answers are transcribed strictly on your device using Apple's SpeechAnalyzer framework. Job parsing, question generation, and rubric scoring run strictly on your device using Apple Foundation Models.</p>
+            </div>
+            <div class="split-note">
+              <span class="mono-label">ANDROID</span>
+              <p>RoleDrill v1.0 requests <strong>no <code>INTERNET</code> permission</strong>. Spoken answers are transcribed locally using Android's offline speech recognition service. Camera and PDF scans use bundled on-device ML Kit text recognition. Job parsing, question generation, and rubric scoring run locally via Gemini Nano (Android AICore on supported devices) or our built-in deep local NLP engine.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="doc-section" id="purchases">
+          <h2><span class="sec-num">03</span> Purchases &amp; Local Storage</h2>
+          <div class="split-notes">
+            <div class="split-note">
+              <span class="mono-label">IOS (STOREKIT 2)</span>
+              <p>Subscriptions are processed directly by Apple via StoreKit 2. We never receive your payment details. A numeric counter tracking lifetime free job description usage is stored locally in your device Keychain.</p>
+            </div>
+            <div class="split-note">
+              <span class="mono-label">ANDROID</span>
+              <p>RoleDrill for Android v1.0 is completely free with no in-app purchases and zero network permissions. If optional RoleDrill Pro subscriptions are introduced in a future update, payments will be processed directly by Google Play Billing and this policy (along with Play Console Data Safety) will be updated accordingly.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="doc-section" id="deletion">
+          <h2><span class="sec-num">04</span> Deleting Your Data</h2>
+          <p>You can delete individual sessions anytime in <strong>History</strong>, or wipe all locally stored job descriptions, transcripts, scores, PDF reports, and audio recordings immediately via <strong>Settings → Delete All Data</strong> (iOS) or <strong>Settings → Erase All Local Data</strong> (Android).</p>
+        </section>
+
+        <section class="doc-section" id="disclaimer">
+          <h2><span class="sec-num">05</span> AI Feedback Disclaimer</h2>
+          <p>Scores, rubric breakdowns, and coaching suggestions are AI-generated practice feedback only and do not represent a hiring prediction, HR assessment, or employment decision.</p>
+        </section>
+
+        <section class="doc-section" id="contact">
+          <h2><span class="sec-num">06</span> Contact</h2>
+          <p>Questions about privacy or data handling? Email us anytime at <a href="mailto:gvkvy8620@gmail.com">gvkvy8620@gmail.com</a>.</p>
+        </section>
+      </article>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div><strong>RoleDrill</strong> · Zero-Cloud Privacy Vault</div>
+    <div class="footer-links">
+      <a href="index.html">Overview</a>
+      <a href="support.html">Support &amp; FAQ</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="mailto:gvkvy8620@gmail.com">Contact</a>
+    </div>
+    <p class="disclaimer-note">Scores and feedback are AI-generated for interview practice only and are not a hiring prediction or employment evaluation.</p>
+  </footer>
+
+  <nav class="mobile-pill-dock" aria-label="Mobile Navigation">
+    <a href="index.html">Home</a>
+    <a href="privacy.html" aria-current="page">Privacy</a>
+    <a href="support.html">Support</a>
+    <a href="terms.html">Terms</a>
+  </nav>
 </body>
 </html>
