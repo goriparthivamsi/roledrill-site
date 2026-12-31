@@ -7,6 +7,11 @@
   <meta name="description" content="RoleDrill Terms of Use for iOS and Android: AI practice disclaimer, Free Plan & RoleDrill Pro subscriptions, and device requirements.">
   <link rel="stylesheet" href="styles.css">
   <script src="theme.js"></script>
+  <script src="motion.js" defer></script>
+  <meta name="theme-color" content="#070A14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23070A14'/%3E%3Cg fill='%23fff'%3E%3Crect x='5' y='11' width='2.6' height='6' rx='1.3'/%3E%3Crect x='8.9' y='8' width='2.6' height='12' rx='1.3'/%3E%3Crect x='16.6' y='9' width='2.6' height='10' rx='1.3'/%3E%3Crect x='20.4' y='11.5' width='2.6' height='5' rx='1.3'/%3E%3C/g%3E%3Crect x='12.7' y='5' width='2.6' height='18' rx='1.3' fill='%236386F4'/%3E%3C/svg%3E">
 </head>
 <body>
   <header class="site-header">
@@ -40,21 +45,17 @@
     </div>
   </header>
 
-  <main class="page-shell">
-    <section class="obsidian-hero compact">
-      <svg class="hero-wave-bg" viewBox="0 0 1000 340" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 150 C 280 70, 580 230, 1000 130" fill="none" stroke="var(--accent-luminous)" stroke-width="1.8" />
-        <path d="M0 230 C 320 150, 620 290, 1000 205" fill="none" stroke="var(--accent-luminous)" stroke-width="1.2" />
-      </svg>
-
-      <div class="obsidian-hero-grid">
-        <div>
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
           <span class="mono-label hero-eyebrow">LEGAL · EFFECTIVE DECEMBER 24, 2026</span>
-          <h1>Terms of Use</h1>
+          <h1><span class="line"><span>Terms of Use</span></span></h1>
           <p class="hero-lead">Clear, straightforward terms covering AI practice disclaimers, Free vs. RoleDrill Pro plans across iOS and Android, and device requirements.</p>
-        </div>
       </div>
+      <canvas class="wave" data-wave="quiet" aria-hidden="true"></canvas>
     </section>
+
+    <div class="sheet"><div class="page-shell">
 
     <section class="tier-grid" aria-label="Plan Overview">
       <div class="tier-card">
@@ -124,9 +125,11 @@
         </section>
       </article>
     </div>
+  </div></div>
   </main>
 
   <footer class="site-footer">
+    <div class="wrap footer-inner">
     <div><strong>RoleDrill</strong> · Terms of Use</div>
     <div class="footer-links">
       <a href="index.html">Overview</a>
@@ -135,6 +138,7 @@
       <a href="mailto:gvkvy8620@gmail.com">Contact</a>
     </div>
     <p class="disclaimer-note">Scores and feedback are AI-generated for interview practice only and are not a hiring prediction or employment evaluation.</p>
+    </div>
   </footer>
 
   <nav class="mobile-pill-dock" aria-label="Mobile Navigation">
